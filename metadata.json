@@ -1,0 +1,6 @@
+{
+  "name": "Actividad 3: Aplicación para blog",
+  "description": "Aplicación web estática y responsiva de blog, con página de bienvenida y gestión de publicaciones local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
